@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  background-attachment: #f2f2f2;
+}
+
+.menu {
+  background-color: #333333;
+  padding: 20px;
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu li {
+  display: inline-block;
+  list-style: none;
+  margin: 0 10px;
+  font-size: 18px;
+}
+
+.menu li a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu li a:hover,
+.menu li a:active {
+  color: gold;
+  text-decoration: underline;
+}
+
+.content-section {
+    padding: 20px 40px;
+}
+
+.content {
+    font-size: 18px;
+}
